@@ -1,0 +1,25 @@
+{
+  "name": "dsh-bridge",
+  "displayName": "DSH Bridge (DeepSeek Harness)",
+  "version": "1.0.0",
+  "description": "Delegate long-running engineering tasks from Antigravity to the local DeepSeek Harness agent (DeepSeek-V4.1-Flash) over MCP stdio: persistent per-task sessions, multi-turn memory, charter-enforced quality rules, session rotation for anti-degradation, and a verifiable transcript.",
+  "author": {
+    "name": "CuteMangogo"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/CuteMangogo/dsh-bridge",
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "mcp",
+    "delegation",
+    "sub-agent",
+    "orchestration",
+    "local"
+  ],
+  "suggestedPrompts": [
+    "Use dsh_create_session to implement and test a CLI tool in this workspace, then inspect the session log",
+    "Split this large refactor across three parallel DSH sessions and summarize the verified results",
+    "This session has grown long — rotate it with dsh_rotate_session and continue on a fresh worker"
+  ]
+}
